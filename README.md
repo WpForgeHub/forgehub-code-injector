@@ -39,4 +39,4 @@ Zero-bloat site-wide Header (`wp_head`), Body Open (`wp_body_open`), and Footer 
 
 - Product Page: https://wpforgehub.com/product/code-injector/
 - Documentation: https://wpforgehub.com/docs/
-- Support: support@wpforgehub.com
+- Support: [WPForgeHub Support Portal](https://wpforgehub.com/support/) & [GitHub Issues](https://github.com/WpForgeHub/forgehub-code-injector/issues)
