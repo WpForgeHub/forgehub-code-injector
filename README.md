@@ -29,6 +29,14 @@ Zero-bloat site-wide Header (`wp_head`), Body Open (`wp_body_open`), and Footer 
 | Device (Desktop / Mobile) & User Role / Guest Targeting | — | ✅ |
 | JSON Import / Export for Staging-to-Production Migration | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Header & Footer Scripts WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-code-injector` to `/wp-content/plugins/`.
